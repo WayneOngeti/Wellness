@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">TemboWaymne</string>
+    <string name="healthy_recipes">
+        1.Fruit salad\nA mix of fresh fruits like bananas,apples and oranges.\n\n
+        2.Grilled chicken\nlow-fat grilled chicken served with vegetable.\n\n
+        3.Vegetable stir fry\ncarrots,broccoli and peppers cooked lightly.\n\n
+        4.Oatmeal Breakfast\nOats with milk and fruits.\n\n5.avocado Toast\nwhole grain breed topped with avocado.\n\n
+        6.Boiled eggs\nrich in proteins and easy to prepare.\n\n7.Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n
+        8.Brown Rice and Beans\nHealthy and full of fiber.\n\n9.Baked Fish\nFish baked with lemon and spices.\n\n
+        10.Greek yoghurt with Honey\nGood For digestion and very nutritious
+    </string>
+
+    <string name="nutrition">
+        Nutrition Tips\n\
+        1.Eat a Balanced Diet\n
+        Include carbohydrates,proteins and healthy fats in every meal.\n\n
+        2.Stay Hydrated\nDrink plenty of water throughout the day to support body functions.\n\n
+        3.eat more fruits and Vegetables\nThey Are rich in vitamins,minerals and fiber.\n\n
+        4.Choose whole Grains\nopt For brown rice,oats and whole wheat instead of refined grains.\n\n
+        5.Limit sugar Intake\nreduce consumptions of sugary drinks and snacks.\n\n
+        6.include proteins in Meals\neat foods like eggs,beans,fish and lean meat.\n\n
+    </string>
+
+    <string name="meditation">Meditation Guide\n\n
+    1.Find a Quiet Space\nChoose a calm and peaceful place where you wont be distracted. \n\n
+    2.Sit Comfortably\nSit in a relaced position with your back straight. \n\n
+    3.Focus on your Breath\nBreathe in slowly through your nose and out through your mouth. \n\n
+    4.Be Present\nLet go of thoughts about the past or future
+    5.Start small\nbegin with 5-10 minutes and gradually increase your time.\n\n
+    6.Use a calm mindset\nDont force your thoughts away just-observe them and let them pass.\n\n
+    7.Practice regularly\nMeditate daily to build consistency and mental clarity.\n\n
+    8.Relax your body\nRelease tension from your shoulders,Neck and face.\n\n
+    9.Try guided meditation\nlisten to calming instructions if your beginner.\n\n
+    10.End gently\nslowly open your eyes and take a moment before returning to your day.
+</string>
+
+    <string name="hydration_alert">
+        1.Prevents dehydration symptoms like dizziness, fatigue, and headaches.\n\n
+        2.Maintains cognitive function (focus) and supports joint/muscle health.\n\n
+        3.Ensures steady fluid intake throughout the day rather than relying on thirst.\n\n
+        4.In the morning start with a full glass of water upon waking to counteract overnight dehydration.\n\n
+        5.Throughout Day: Keep a reusable water bottle visible; aim for roughly 8–12 glasses.\n\n
+        6.During meal Times Consume water with meals to aid digestion and boost overall hydration.\n\n
+        7.Use apps or trackers to set automatic,, activity-adjusted, daily fluid goals.\n\n
+
+
+
+
+
+    </string>
+
+    <string name="start_exercise">
+        1.Strengthens the heart, improves circulation, and reduces the risk of high blood pressure, stroke, and heart disease.\n\n
+        2.Increases mass and density, reducing the risk of osteoporosis and injuries.\n\n
+        3.Increases metabolism and burns calories, helping to maintain a healthy weight.\n\n
+        4.Regulates blood sugar and lowers the risk of Type 2 diabetes and certain cancers.\n\n
+        5.Enhances flexibility, balance, and posture, which helps prevent falls in older adults.\n\n
+        6.Supports brain health and may slow age-related cognitive decline.\n\n
+        7.Promotes deeper and more restful sleep.\n\n
+        8.Increases overall daily energy levels.\n\n
+    </string>
+
+    <string name="daily_motivation">Daily Motivation\n\n
+
+     1."Small steps every day lead to big results."\n\n
+     2."Don't limit your challenges. Challenge your limits."\n\n
+     3."Work hard in silence, let your success be the noise."\n\n
+     4."If opportunity doesn't knock, build a door."\n\n
+     5."Hard work beats talent when talent doesn't work hard."\n\n
+     6."Gratitude turns what we have into enough."\n\n
+     7."Do the best you can until you know better. Then when you know better, do better."\n\n
+     8."Sometimes the work is resting."\n\n
+     9."Your only limit is your mind."\n\n
+    10."Letting go creates space for opportunities to come."\n\n
+    </string>
+
+    <string name="progress">Check Progress\n\n
+        1. Review your tasks\nLook at what you planned for the day.\n\n
+        2. Mark completed items\nIdentify what you have already finished\n\n
+        3. Measure your progress\nSee how far you have come towards your goal\n\n
+        4. Identify challenges\nNote any difficulties you have faced.\n\n
+        5. Stay honest\nBe realistic about your perfomance.\n\n</string>
+
+    <string name="goals">Daily Goals\n\n
+        1. set clear goals\nDecide what you want to achieve today\n\n
+        2. Prioritise Tasks\nFocus on the most important things first\n\n
+        3. Break it down\ndivide big tasks into smaller stepd\n\n
+        4. Stay organised\nKeep a list to track your progrss\n\n
+        5. Manage your time\nAllocate time wisely for each task\n\n
+    </string>
+</resources>
